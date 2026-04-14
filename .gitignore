@@ -1,0 +1,11 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# System
+.DS_Store
+Thumbs.db
+
+# OS
+*.tmp
